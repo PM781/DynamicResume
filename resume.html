@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="my-name">Your Name</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html" aria-current="page">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="resume-top">
+      <h1>Resume</h1>
+      <button type="button" id="print">Print or save as PDF</button>
+    </div>
+
+    <div class="paper">
+      <header>
+        <h2 class="my-name">Your Name</h2>
+        <p>Bengaluru, India. <a class="my-email" href="mailto:sharanyamanjunath1006@gmail.com">sharanyamanjunath1006@gmail.com</a></p>
+      </header>
+
+      <section>
+        <h3>Education</h3>
+        <p><strong>B.E. in Computer Science Engineering</strong>, 3rd Year<br>
+        CMR Institute of Technology, Bengaluru | CGPA 8.4 | 2028 (pursuing) </p>
+        <p><strong>12th Grade</strong>Science<br>
+        Ryan International School | 89% | 2024</p>
+        <p><strong>10th Grade</strong>Science<br>
+        Ryan International School | 90% | 2022</p>
+        <p><strong>Diploma in Fine Arts</strong>, in progress<br>
+        School of Athens</p>
+      </section>
+
+      <section>
+        <h3>Projects</h3>
+        <ul>
+          <li><strong>Brio</strong>, a Stone Crushing Unit Production Management System for a working stone crushing business. React, FastAPI, PostgreSQL</li>
+          <li><strong>NoteIQ</strong>, an AI-assisted study tool that parses your notes and question papers. Flask, LLaMA 3.1, SQLite</li>
+          <li><strong>LexiLearn AI</strong>, an adaptive vocabulary learning app. FastAPI, Gemini AI</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Skills</h3>
+        <table>
+          <tr><th>Languages</th><td>Python, Java, C, C++, JavaScript, SQL</td></tr>
+          <tr><th>Web</th><td>HTML, CSS, jQuery, PHP, React, Flask, FastAPI, Tailwind CSS</td></tr>
+          <tr><th>AI</th><td>Gemini API, Groq API, spaCy, NLTK</td></tr>
+          <tr><th>Operating Systems</th><td>Linux, Windows</td></tr>
+          <tr><th>Databases</th><td>MySQL, PostgreSQL, MongoDB, SQLite</td></tr>
+          <tr><th>Tools</th><td>Git, GitHub, VS Code, Linux, Solid Edge</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h3>Awards</h3>
+        <ul>
+          <li>Top 5% in NPTEL for The Joy of Programming Using Python, with a score of 99%, Nov 2026</li>
+          <li>Top 20% International finalist, International Youth Math Challenge, Feb 2025</li>
+          <li>Cleared all 3 levels in Srinivasa Ramanujan Mathematical Competition, Dec 2025</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Responsibilities</h3>
+        <ul>
+          <li>Student Placement Coordinator, Department of CSE</li>
+          <li>Student Editor</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Online Courses</h3>
+        <ul>
+          <li>Unlox : Generative AI</li>
+          <li>Infosys Springboard : Learning Full Stack Development,2026</li>
+          <li>Infosys Springboard : Programming in Python</li>
+          <li>Infosys Springboard : Programming Using C++</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p><span class="my-name">Your Name</span>, Bengaluru</p>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/details.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

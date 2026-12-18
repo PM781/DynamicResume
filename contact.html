@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="my-name">Sharanya Patake Manjunath</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Write to me</h1>
+    <p class="lead">About a project, an internship, or a book I should read next.</p>
+
+    <form id="letter" class="paper" novalidate>
+      <label for="from">Your name</label>
+      <input type="text" id="from" autocomplete="name">
+      <p class="error" id="from-error"></p>
+
+      <label for="subject">What is it about?</label>
+      <input type="text" id="subject">
+      <p class="error" id="subject-error"></p>
+
+      <label for="message">Your letter</label>
+      <textarea id="message" rows="7"></textarea>
+      <p class="error" id="message-error"></p>
+
+      <button type="submit">Open in email</button>
+      <p id="sent" role="status">Your email app should open with the letter ready to send. If it doesn't, write to <a class="my-email" href="#">you@example.com</a>.</p>
+    </form>
+
+    <ul class="links">
+      <li><a class="my-email" href="#">you@example.com</a></li>
+      <li><a id="github" href="#">GitHub</a></li>
+      <li><a id="linkedin" href="#">LinkedIn</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p><span class="my-name">Your Name</span>, Bengaluru</p>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/details.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

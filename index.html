@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="my-name">Your Name</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <p id="greeting" aria-hidden="true">Hello</p>
+      <h1>The lamp stays lit until the work lets go of me.</h1>
+      <p>Some nights it's paint, some nights it's music, and sometimes it's code. Hey, I'm a third-year student at CMR Institute of Technology, Bengaluru who is currently pursuing a degree in Computer Science Engineering.</p>
+    </section>
+    <section>
+      <h2>Take a book off the shelf</h2><h5> (click to open)</h5>
+      <div class="shelf">
+        <button type="button" class="spine" data-book="code" style="--cloth: #5e2523; --height: 250px">Engineering</button>
+        <button type="button" class="spine" data-book="art" style="--cloth: #2f3d4d; --height: 264px">Fine arts</button>
+        <button type="button" class="spine" data-book="dance" style="--cloth: #33463a; --height: 278px">Dance</button>
+        <button type="button" class="spine" data-book="literature" style="--cloth: #7a5a30; --height: 228px">Literature</button>
+        <button type="button" class="spine" data-book="languages" style="--cloth: #4c3340; --height: 290px">Languages</button>
+      </div>
+
+      <div class="paper" id="open-book" aria-live="polite">
+        <article id="code">
+          <h3>Engineering</h3>
+          <h4>Computer Science</h4>
+          <p>Most of my projects begin with a real problem close to me. I wanted a better way to study from my own notes, so I built NoteIQ. A family business was running on a pile of disconnected Excel sheets, so I built Brio to help them organize their operations.</p>
+          <p><a href="projects.html">See the projects</a></p>
+        </article>
+        <article id="art">
+          <h3>Fine arts</h3>
+          <h4>Diploma</h4>
+          <p>I paint places for the way they feel: the warmth of sunlight, the quiet yet long nights of summer. Now and then I turn to realism, and let something be exactly what it is.<br> Oil is where I'm most at home, though my diploma at School of Athens also takes me through other mediums such as charcoal, acrylic, and oil pastel. <br><quote><em>"To develop a complete mind: Study the science of art; Study the art of science. Learn how to see. Realize that everything connects to everything else." ―Leonardo da Vinci</em></quote></p>
+          <div class="gallery">
+    <figure>
+      <img src="Serenity.jpeg" alt="Oil painting of a bridge">
+      <figcaption>Serenity, oil</figcaption>
+    </figure>
+    <figure>
+      <img src="Cherries.jpeg" alt="Oil painting of cherries on a table">
+      <figcaption>Cherries, oil</figcaption>
+    </figure>
+    <figure>
+      <img src="Doug.jpeg" alt="Oil painting of a dog's portrait">
+      <figcaption>Dog, oil</figcaption>
+    </figure>
+  </div>
+        </article>
+        <article id="dance">
+          <h3>Dance</h3>
+          <h4>Bharathanatyam</h4>
+          <p>I have always liked the feeling of being on the stage. The bliding lights and the blaring music is almost a comfort. By the end I'm sore and out of breath, and happiest when I know that I have outdone myself.</p>
+          <p>I've trained in Bharatanatyam for ten years<br><quote><em>"And those who were seen dancing were thought to be insane by those who could not hear the music."― Friedrich Nietzsche</em></quote></p>
+        </article>
+        <article id="literature">
+          <h3>Literature</h3>
+          <p>There is something about clever people making terrible decisions in old buildings: <em>The Secret History</em>, <em>If We Were Villains</em>, <em>Animal Farm</em>, and <em>The Frankenstein</em>, are a few of the many books that have captivated me.</p>
+          <p>I move between modern literature and the classics, and this website owes its lighting to both.<br><quote><em>“The books that the world calls immoral are books that show the world its own shame.”― Oscar Wilde, The Picture of Dorian Gray</em></quote></p>
+        </article>
+        <article id="languages">
+          <h3>Languages</h3>
+          <p>I learn languages for the love of learning them, and because a culture tells you more in its own tongue than it ever will in translation.</p>
+          <p>So far there's English, Marathi, Kannada, Hindi, Italian and Japanese, with Russian just begun. <br><quote><em>“Learning another language is not only learning different words for the same things, but learning another way to think about things.” – Flora Lewis</em></quote></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><span class="my-name">Your Name</span>, Bengaluru</p>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/details.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

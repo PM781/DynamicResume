@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="my-name">Your Name</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Projects</h1>
+    <p class="lead">Things I've built, and what each one is for.</p>
+
+    <article class="project" id="brio">
+      <h2>Brio</h2>
+      <p>A  Stone Crushing Unit Production Management System for my dad's stone crushing business.</p>
+      <button type="button" class="more" aria-expanded="false">Read more</button>
+      <div class="project-details">
+        <p>The business kept its records across many separate Excel sheets. Brio brings weighbridge tickets, production, stock, diesel, expenses and payroll into one place.</p>
+        <p>The internet at the site isn't reliable, so it runs on a local server there and sends a copy to the cloud when there's a connection. Each person sees only what their role allows, and every correction is recorded.</p>
+        <p class="tech">React, FastAPI, PostgreSQL, SQLAlchemy, JWT</p>
+        <p><a class="project-link" data-project="brio" href="#">See the code on GitHub</a></p>
+      </div>
+    </article>
+
+    <article class="project" id="noteiq">
+      <h2>NoteIQ</h2>
+      <p>An ai-assissted study tool that parses your notes and question papers and prepares QA pairs based on the PYQs you upload.</p>
+      <button type="button" class="more" aria-expanded="false">Read more</button>
+      <div class="project-details">
+        <p>Upload a PDF and it picks out questions and answers worth revising, matches past exam papers to the right part of your notes, and tests you with MCQs and active recall.</p>
+        <p>Six classmates tried it and averaged 85% on their tests afterwards.</p>
+        <p class="tech">Python, Flask, Groq API (LLaMA 3.1), spaCy, NLTK, PyMuPDF, SQLite, Chart.js</p>
+        <p><a class="project-link" data-project="noteiq" href="#">See the code on GitHub</a></p>
+      </div>
+    </article>
+
+    <article class="project" id="aigridalert">
+      <h2>AIGridAlert</h2>
+      <p>A disaster response dashboard for Karnataka.</p>
+      <button type="button" class="more" aria-expanded="false">Read more</button>
+      <div class="project-details">
+        <p>It sorts incoming reports into 15 kinds of disaster and suggests whether to send a fire or medical unit. An operator checks the suggestion before anything is sent, and every mission is logged.</p>
+        <p>Built for the Innovatex hackathon.</p>
+        <p class="tech">Python, Flask, MongoDB, React, Gemini AI, spaCy, NLTK, JWT</p>
+        <p><a class="project-link" data-project="aigridalert" href="#">See the code on GitHub</a></p>
+      </div>
+    </article>
+
+    <article class="project" id="lexilearn">
+      <h2>LexiLearn AI</h2>
+      <p>A vocabulary app that adapts to you.</p>
+      <button type="button" class="more" aria-expanded="false">Read more</button>
+      <div class="project-details">
+        <p>Words come back for revision at growing intervals, and the quizzes are generated to match how you're doing.</p>
+        <p class="tech">Python, FastAPI, Pydantic, Gemini AI, JavaScript, Tailwind CSS</p>
+        <p><a class="project-link" data-project="lexilearn" href="#">See the code on GitHub</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p><span class="my-name">Your Name</span>, Bengaluru</p>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/details.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
