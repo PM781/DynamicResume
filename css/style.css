@@ -289,6 +289,45 @@ button:hover {
   }
 }
 
+/* portrait on the home page */
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 68px;
+}
+
+.intro p:last-child {
+  margin-bottom: 0;
+}
+
+.portrait {
+  flex: none;
+  width: 220px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: 3px solid var(--brass);
+  border-radius: 50%;
+  outline: 1px solid var(--brass);
+  outline-offset: 6px;
+  filter: sepia(0.2);
+}
+
+@media (max-width: 640px) {
+  .intro {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 48px;
+  }
+
+  .portrait {
+    width: 150px;
+    margin: 7px;
+  }
+}
+
 /* projects */
 
 .project {
